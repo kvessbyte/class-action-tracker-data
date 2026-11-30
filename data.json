@@ -920,13 +920,27 @@
       "qualifies": "See source page.",
       "source_url": "",
       "needs_review": true
+    },
+    {
+      "id": "marc-a-claas-v-abaxx-technologies-inc-joshua-crumb-steve-fra",
+      "name": "Marc A. Claas v. Abaxx Technologies Inc., Joshua Crumb, Steve Fray, Margot Naudie, W. Scott Leckie, Thomas McMahon, Catherine Flax, Cyrus Hiramanek, Jeffrey Cur",
+      "category": "Financial",
+      "scope": "Ontario",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received November 27 2026, posted November 30 2026; Ontario; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=11/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=11/01/26",
+      "needs_review": true
     }
   ],
-  "checked": "2026-11-30T05:42:29+00:00",
+  "checked": "2026-11-30T18:02:14+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 3 candidate entries",
-    "cba: parsed 14 filings for 2026-11",
+    "cba: parsed 15 filings for 2026-11",
     "cba: parsed 17 filings for 2026-10"
   ],
   "updated": "2026-11-30"
