@@ -964,12 +964,12 @@
       "needs_review": true
     }
   ],
-  "checked": "2026-12-04T12:29:08+00:00",
+  "checked": "2026-12-05T00:29:48+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 3 candidate entries",
     "cba: no filings parsed for 2026-12",
     "cba: parsed 15 filings for 2026-11"
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
