@@ -962,9 +962,23 @@
       "qualifies": "See source page.",
       "source_url": "",
       "needs_review": true
+    },
+    {
+      "id": "yaz-yasmin",
+      "name": "Yaz / Yasmin",
+      "category": "Uncategorized",
+      "scope": "Canada-wide",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "New listing spotted on canooq - verify before publishing details.",
+      "claim_url": "",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "",
+      "needs_review": true
     }
   ],
-  "checked": "2026-12-07T05:43:56+00:00",
+  "checked": "2026-12-07T18:09:10+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 3 candidate entries",
