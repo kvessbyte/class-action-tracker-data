@@ -1004,13 +1004,27 @@
       "qualifies": "See source page.",
       "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
       "needs_review": true
+    },
+    {
+      "id": "winnifred-rebecca-robichaud-and-nova-scotia-health-a-body-co",
+      "name": "WINNIFRED REBECCA ROBICHAUD - AND - NOVA SCOTIA HEALTH, a body corporate",
+      "category": "Uncategorized",
+      "scope": "Nova Scotia",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received December 7 2026, posted December 8 2026; Nova Scotia; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
     }
   ],
-  "checked": "2026-12-08T09:24:44+00:00",
+  "checked": "2026-12-08T22:56:25+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 4 candidate entries",
-    "cba: parsed 1 filings for 2026-12",
+    "cba: parsed 2 filings for 2026-12",
     "cba: parsed 15 filings for 2026-11"
   ],
   "updated": "2026-12-08"
