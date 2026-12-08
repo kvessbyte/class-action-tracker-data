@@ -976,14 +976,42 @@
       "qualifies": "See source page.",
       "source_url": "",
       "needs_review": true
+    },
+    {
+      "id": "find-my-savings",
+      "name": "Find my savings",
+      "category": "Uncategorized",
+      "scope": "Canada-wide",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "New listing spotted on canooq - verify before publishing details.",
+      "claim_url": "https://www.canooq.ca/save-money",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://www.canooq.ca/save-money",
+      "needs_review": true
+    },
+    {
+      "id": "tristan-connelly-et-al-v-meta-platforms-inc-facebook-canada-",
+      "name": "Tristan Connelly et al v. Meta Platforms Inc., Facebook Canada Ltd and Essilorluxottica Canada Inc.",
+      "category": "Consumer",
+      "scope": "British Columbia",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received December 2 2026, posted December 7 2026; British Columbia; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
     }
   ],
-  "checked": "2026-12-07T18:09:10+00:00",
+  "checked": "2026-12-08T09:24:44+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
-    "canooq: parsed 3 candidate entries",
-    "cba: no filings parsed for 2026-12",
+    "canooq: parsed 4 candidate entries",
+    "cba: parsed 1 filings for 2026-12",
     "cba: parsed 15 filings for 2026-11"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
