@@ -1018,14 +1018,84 @@
       "qualifies": "See source page.",
       "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
       "needs_review": true
+    },
+    {
+      "id": "jacynthe-gagnon-et-ferme-mara-ch-re-audet-s-e-n-c-c-premier-",
+      "name": "JACYNTHE GAGNON, et FERME MARAÎCHÈRE AUDET s.e.n.c., C. PREMIER TECH EAU ET ENVIRONNEMENT, et PREMIER TECH EAU ET ENVIRONNEMENT LTÉE, et PREMIER TECH EAU ET ENV",
+      "category": "Consumer",
+      "scope": "Quebec",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received November 26 2026, posted December 9 2026; Quebec; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
+    },
+    {
+      "id": "l-a-c-bce-inc-et-al",
+      "name": "L. A. c. BCE INC. et al.",
+      "category": "Uncategorized",
+      "scope": "Quebec",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received November 30 2026, posted December 9 2026; Quebec; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
+    },
+    {
+      "id": "marie-anne-roiseux-c-toyota-canada-inc-toyota-credit-canada-",
+      "name": "Marie-Anne Roiseux c. Toyota Canada inc., Toyota Credit Canada inc., 1857-2123 Québec inc., Honda Canada inc., Honda Canada Finance inc., Hyundai Auto Canada Co",
+      "category": "Consumer",
+      "scope": "Quebec",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received December 4 2026, posted December 9 2026; Quebec; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
+    },
+    {
+      "id": "a-b-c-ovo-fertilit-inc",
+      "name": "A.B. c. Ovo Fertilité inc.",
+      "category": "Product liability",
+      "scope": "Quebec",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received December 4 2026, posted December 9 2026; Quebec; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
+    },
+    {
+      "id": "dave-charles-c-gymshark-inc-et-babyboo-fashion-pty-limited-e",
+      "name": "DAVE CHARLES c. GYMSHARK INC. et BABYBOO FASHION PTY LIMITED et BAGGU CORPORATION et BLACKLYTE INC. et BOMBAS LLC et BROOKLINEN INC. et CALIFORNIA PAK, LLC et C",
+      "category": "Consumer",
+      "scope": "Quebec",
+      "status": "watch",
+      "deadline": null,
+      "deadline_note": "Listed in the CBA National Class Action Database (received December 4 2026, posted December 9 2026; Quebec; status: Not certified/Pas encore autorisé). Not yet certified - no claims open. Verify before publishing details.",
+      "claim_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "payout": "TBD",
+      "qualifies": "See source page.",
+      "source_url": "https://cbaapps.org/ClassAction/CAMonthYear.aspx?date=12/01/26",
+      "needs_review": true
     }
   ],
-  "checked": "2026-12-09T09:02:07+00:00",
+  "checked": "2026-12-10T02:08:10+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 4 candidate entries",
-    "cba: parsed 2 filings for 2026-12",
+    "cba: parsed 7 filings for 2026-12",
     "cba: parsed 15 filings for 2026-11"
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
