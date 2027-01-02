@@ -1342,12 +1342,12 @@
       "needs_review": true
     }
   ],
-  "checked": "2027-01-01T23:07:53+00:00",
+  "checked": "2027-01-02T04:29:53+00:00",
   "notes": [
     "claim.ca: parsed 1 candidate entries",
     "canooq: parsed 4 candidate entries",
     "cba: no filings parsed for 2027-01",
     "cba: parsed 23 filings for 2026-12"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
